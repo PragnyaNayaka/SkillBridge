@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Join SkillBridge</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="nav-logo">SKILLBRIDGE</div>
+
+        <ul class="nav-page-link">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#students">Explore Students</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="index.html#about">About</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="index.html">
+                <button type="button">Back to Home</button>
+            </a>
+        </div>
+
+    </nav>
+
+    <section class="register-section" id="register">
+
+        <h2>Join SkillBridge</h2>
+
+        <p>Create your student profile and find your teammates.</p>
+
+        <form id="registerForm">
+
+            <input type="text" id="studentName"
+                placeholder="Enter your name" required>
+
+            <input type="text" id="college"
+                placeholder="Enter your college name" required>
+
+            <select id="branch" required>
+                <option value="">Select your branch</option>
+                <option value="CSE">Computer Science and Engineering</option>
+                <option value="ISE">Information Science Engineering</option>
+                <option value="ECE">Electronics</option>
+                <option value="AIML">AI and Machine Learning</option>
+                <option value="OTHER">Other</option>
+            </select>
+
+            <select id="year" required>
+                <option value="">Select your year</option>
+                <option value="1st year">1st Year</option>
+                <option value="2nd year">2nd Year</option>
+                <option value="3rd year">3rd Year</option>
+                <option value="4th year">4th Year</option>
+            </select>
+
+            <input type="text" id="skills"
+                placeholder="Enter your skills (Python, Java, JS...)" required>
+
+            <input type="text" id="interests"
+                placeholder="Enter your interests" required>
+
+            <textarea id="about"
+                placeholder="Tell us about yourself" required></textarea>
+
+            <button type="submit">Create Profile</button>
+
+        </form>
+
+    </section>
+        <script src="register.js"></script>
+</body>
+</html>

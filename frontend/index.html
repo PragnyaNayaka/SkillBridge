@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkillBridge</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="nav-logo">SKILLBRIDGE</div>
+
+        <ul class="nav-page-link">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#students">Explore Students</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+
+            <a href="login.html">
+                <button type="button" id="loginBtn">Login</button>
+            </a>
+
+            <a href="register.html">
+                <button type="button" id="signupBtn">Sign Up</button>
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <h1>Turn Your Skill Into Opportunities</h1>
+
+        <p>
+            Discover talented students, build amazing projects,
+            and grow your skills together.
+        </p>
+
+        <button id="exploreBtn">Explore Students</button>
+
+        <button type="button">Start a Project</button>
+
+    </section>
+
+
+    <!-- Explore Students Section -->
+    <section class="students" id="students">
+
+        <h2>Discover Your Teammates</h2>
+
+        <p>
+            Find students with skills that complement yours.
+        </p>
+
+
+        <!-- Search Input -->
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search by name or skill..."
+        >
+
+
+        <!-- Skill Filter -->
+        <select id="skillFilter" name="skillFilter">
+
+            <option value="">All Skills</option>
+            <option value="python">Python</option>
+            <option value="javascript">JavaScript</option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="react">React</option>
+
+        </select>
+
+
+        <!-- Student Profile Cards -->
+        <div class="student-container">
+
+            <div class="student-card">
+
+                <h3>Student 1</h3>
+
+                <p>Skills: JS, Python, C#</p>
+
+                <p>Interested: Software Development</p>
+
+            </div>
+
+
+            <div class="student-card">
+
+                <h3>Student 2</h3>
+
+                <p>Skills: Python, React, NodeJS</p>
+
+                <p>Interested: Machine Learning</p>
+
+            </div>
+
+
+            <div class="student-card">
+
+                <h3>Student 3</h3>
+
+                <p>Skills: HTML, CSS, JS, NodeJS</p>
+
+                <p>Interested: Web Development</p>
+
+            </div>
+
+
+            <!-- No Results Message -->
+            <p id="noResult" style="display: none;">
+                No result found. Try another search!
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects">
+
+        <h2>Explore Projects</h2>
+
+        <p>
+            Discover projects and find teammates to build something together.
+        </p>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about">
+
+        <h2>About SkillBridge</h2>
+
+        <p>
+            SkillBridge connects students, helps them discover
+            opportunities, and encourages collaborative learning.
+        </p>
+
+    </section>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
